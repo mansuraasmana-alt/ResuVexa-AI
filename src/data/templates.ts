@@ -93,12 +93,12 @@ export const COLOR_COMBINATIONS = [
 ];
 
 export const RESUME_FONTS = [
-  'Arial',
-  'Calibri',
-  'Georgia',
-  'Helvetica',
-  'Times New Roman',
-  'Verdana',
+  { name: 'Arial', cssFamily: 'Arial, sans-serif' },
+  { name: 'Calibri', cssFamily: 'Calibri, sans-serif' },
+  { name: 'Georgia', cssFamily: 'Georgia, serif' },
+  { name: 'Helvetica', cssFamily: 'Helvetica, sans-serif' },
+  { name: 'Times New Roman', cssFamily: "'Times New Roman', serif" },
+  { name: 'Verdana', cssFamily: 'Verdana, sans-serif' },
 ];
 
 export const SECTION_LABELS = {
@@ -106,6 +106,7 @@ export const SECTION_LABELS = {
   objective: 'Career Objective',
   experience: 'Work Experience',
   internships: 'Internships',
+  volunteer: 'Volunteer Experience',
   education: 'Education',
   technicalSkills: 'Technical Skills',
   softSkills: 'Soft Skills',
@@ -113,6 +114,8 @@ export const SECTION_LABELS = {
   certifications: 'Certifications',
   achievements: 'Achievements',
   languages: 'Languages',
+  publications: 'Publications',
+  references: 'References',
 };
 export const createDefaultSections = () => ({
   summary: true,
