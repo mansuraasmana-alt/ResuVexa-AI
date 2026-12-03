@@ -114,3 +114,11 @@ export const SECTION_LABELS = {
   achievements: 'Achievements',
   languages: 'Languages',
 };
+export const createDefaultSections = () => ({
+  summary: true,
+  experience: true,
+  education: true,
+  skills: true,
+  projects: true,
+  certifications: true,
+});
