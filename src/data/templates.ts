@@ -37,3 +37,50 @@ export const templates: any = Object.assign([..._templates], {
 });
 
 export default templates;
+import type { ResumeDesign } from '../types';
+
+export type TemplateCategory =
+  | 'Modern'
+  | 'Professional'
+  | 'Creative'
+  | 'Minimal'
+  | 'ATS Friendly';
+
+export const TEMPLATE_CATEGORIES: TemplateCategory[] = [
+  'Modern',
+  'Professional',
+  'Creative',
+  'Minimal',
+  'ATS Friendly',
+];
+
+export const RESUME_TEMPLATES = [
+  { id: 'tpl-modern-1', name: 'Modern', category: 'Modern', layout: 'single-column', atsFriendly: true, tier: 'free' },
+  { id: 'tpl-classic-1', name: 'Classic', category: 'Professional', layout: 'single-column', atsFriendly: true, tier: 'free' },
+  { id: 'tpl-professional-1', name: 'Professional', category: 'Professional', layout: 'two-column', atsFriendly: true, tier: 'free' },
+  { id: 'tpl-minimal-1', name: 'Minimal', category: 'Minimal', layout: 'single-column', atsFriendly: true, tier: 'free' },
+  { id: 'tpl-creative-1', name: 'Creative', category: 'Creative', layout: 'two-column', atsFriendly: false, tier: 'pro' },
+  { id: 'tpl-executive-1', name: 'Executive', category: 'Professional', layout: 'single-column', atsFriendly: true, tier: 'pro' },
+  { id: 'tpl-ats-1', name: 'ATS Friendly', category: 'ATS Friendly', layout: 'single-column', atsFriendly: true, tier: 'free' },
+  { id: 'tpl-corporate-1', name: 'Corporate', category: 'Professional', layout: 'single-column', atsFriendly: true, tier: 'pro' },
+  { id: 'tpl-simple-1', name: 'Simple', category: 'Minimal', layout: 'single-column', atsFriendly: true, tier: 'free' },
+];
+
+export const createDefaultDesign = (templateId: string): ResumeDesign => ({
+  fontFamily: 'Arial',
+  headingSize: 16,
+  bodySize: 10,
+  fontWeight: '600',
+  lineSpacing: 1.4,
+  sectionSpacing: 12,
+  margins: 40,
+  layout: templateId.includes('creative') || templateId.includes('professional-1')
+    ? 'two-column'
+    : 'single-column',
+  headingColor: '#1e293b',
+  accentColor: '#2563eb',
+  backgroundColor: '#ffffff',
+  sectionStyle: 'underline',
+  dividerStyle: 'solid',
+  showIcons: false,
+});
