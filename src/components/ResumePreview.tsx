@@ -1,9 +1,11 @@
 import React from 'react';
 import { Mail, Phone, MapPin, Linkedin, Github, Globe } from 'lucide-react';
 import { ResumeRecord, ResumeSectionKey } from '../types';
-const RESUME_FONTS: any = [];
-const RESUME_TEMPLATES: any = [];
-const SECTION_LABELS: any = {};
+import {
+  RESUME_FONTS,
+  RESUME_TEMPLATES,
+  SECTION_LABELS,
+} from '../data/templates';
 
 interface ResumePreviewProps {
   resume: ResumeRecord;
