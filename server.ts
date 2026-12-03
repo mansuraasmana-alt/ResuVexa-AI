@@ -1815,7 +1815,7 @@ app.patch('/api/admin/feedback/:id', requireAuth, requireAdmin, (req, res) => {
 });
 
 // Start Vite middleware or static production serving
-const PORT = 3000;
+const PORT = Number(process.env.PORT||3000);
 
 async function startServer() {
   if (process.env.NODE_ENV !== 'production') {
