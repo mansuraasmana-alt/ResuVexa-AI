@@ -84,3 +84,33 @@ export const createDefaultDesign = (templateId: string): ResumeDesign => ({
   dividerStyle: 'solid',
   showIcons: false,
 });
+export const COLOR_COMBINATIONS = [
+  { name: 'Classic Blue', primary: '#2563eb', secondary: '#1e293b' },
+  { name: 'Professional Black', primary: '#111827', secondary: '#374151' },
+  { name: 'Elegant Green', primary: '#047857', secondary: '#064e3b' },
+  { name: 'Modern Purple', primary: '#7c3aed', secondary: '#4c1d95' },
+  { name: 'Minimal Grey', primary: '#4b5563', secondary: '#1f2937' },
+];
+
+export const RESUME_FONTS = [
+  'Arial',
+  'Calibri',
+  'Georgia',
+  'Helvetica',
+  'Times New Roman',
+  'Verdana',
+];
+
+export const SECTION_LABELS = {
+  summary: 'Professional Summary',
+  objective: 'Career Objective',
+  experience: 'Work Experience',
+  internships: 'Internships',
+  education: 'Education',
+  technicalSkills: 'Technical Skills',
+  softSkills: 'Soft Skills',
+  projects: 'Projects',
+  certifications: 'Certifications',
+  achievements: 'Achievements',
+  languages: 'Languages',
+};
